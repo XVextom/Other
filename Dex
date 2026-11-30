@@ -1,4 +1,4 @@
--- loadstring(game:HttpGet("https://raw.githubusercontent.com/Vextom-Script/Other/refs/heads/X/Dex"))()
+-- loadstring(game:HttpGet("https://raw.githubusercontent.com/XVextom/Other/X/Dex"))()
 
 --[[
 	Dex++
